@@ -1,6 +1,6 @@
 name: sms_module
 description: "A new Flutter project."
-
+resolution: workspace
 # The following defines the version and build number for your application.
 # A version number is three numbers separated by dots, like 1.2.43
 # followed by an optional build number separated by a +.
@@ -18,8 +18,8 @@ description: "A new Flutter project."
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.10.1
-
+  sdk: '^3.10.1'
+  flutter: ">=3.0.0"
 dependencies:
   flutter:
     sdk: flutter
@@ -85,7 +85,7 @@ flutter:
   # maintain consistency when adding or modifying assets and plugins.
   # They also do not have any bearing on your native host application's
   # identifiers, which may be completely independent or the same as these.
-  module:
-    androidX: true
-    androidPackage: com.example.sms_module
-    iosBundleIdentifier: com.example.smsModule
+#  module:
+#    androidX: true
+#    androidPackage: com.example.sms_module
+#    iosBundleIdentifier: com.example.smsModule
